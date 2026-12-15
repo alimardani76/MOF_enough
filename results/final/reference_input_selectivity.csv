@@ -1,0 +1,5 @@
+target,numerator,denominator,factor,floor_mmol_g,rows,numerator_floor_hits,denominator_floor_hits,sse,tss,structure_r2
+postcomb_log_selectivity,postcomb_CO2_0.15bar,postcomb_N2_0.75bar,4.88235294117647,1e-05,255939,1,0,157095.35552083288,564259.2707259244,0.7215901205863604
+precomb_log_selectivity,precomb_CO2_16bar,precomb_H2_24bar,1.4999999999999998,1e-05,255939,0,0,107.19198018177028,246183.9984023241,0.9995645859159108
+ngp_log_selectivity,ngp_CO2_1.0bar,ngp_CH4_9.0bar,9.0,1e-05,255939,0,0,186.15572766534183,71758.05667275026,0.9974057863841784
+landfill_log_selectivity,landfill_CO2_3.2bar,landfill_CH4_4.4bar,1.375,1e-05,255939,0,0,564.4234971859017,56704.26426774009,0.9900461895683741

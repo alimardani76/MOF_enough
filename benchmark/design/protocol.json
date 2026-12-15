@@ -1,0 +1,240 @@
+{
+  "schema": "paper5-science/1.1",
+  "estimator_seed": 42,
+  "inner_seed": 941,
+  "alternative_partition_seed": 152026,
+  "sampler_seed_B": 42,
+  "sampler_seed_C": 31415,
+  "n_startup_trials": 10,
+  "both_budgets": [
+    10,
+    30
+  ],
+  "sensitivity_outer": [
+    "balanced_group_fold_1",
+    "balanced_group_fold_3"
+  ],
+  "pairs": {
+    "CH4_65bar": [
+      "geometry_only",
+      "geo_plus_rac"
+    ],
+    "precomb_CO2_16bar": [
+      "geometry_only",
+      "geo_plus_rac"
+    ],
+    "postcomb_CO2_0.015bar": [
+      "geometry_only",
+      "geo_plus_rac",
+      "geometry_plus_topology"
+    ],
+    "postcomb_working_capacity": [
+      "geometry_plus_topology",
+      "geo_plus_rac"
+    ],
+    "ngp_log_selectivity": [
+      "enriched_interpretable",
+      "geo_plus_rac"
+    ],
+    "landfill_log_selectivity": [
+      "enriched_interpretable",
+      "geo_plus_rac"
+    ]
+  },
+  "A_fixed": {
+    "ridge": {
+      "alpha": 1.0
+    },
+    "rf": {
+      "n_estimators": 200,
+      "max_depth": 18,
+      "min_samples_leaf": 4,
+      "max_features": 0.5
+    },
+    "lgbm": {
+      "objective": "regression",
+      "n_estimators": 500,
+      "num_leaves": 63,
+      "max_depth": 10,
+      "min_child_samples": 100,
+      "learning_rate": 0.05,
+      "colsample_bytree": 0.8,
+      "subsample_freq": 0,
+      "subsample": 1.0,
+      "reg_lambda": 0.1
+    }
+  },
+  "study_fixed": {
+    "rf": {},
+    "lgbm": {
+      "objective": "regression",
+      "subsample_freq": 0,
+      "subsample": 1.0
+    }
+  },
+  "historical_search": {
+    "rf": {
+      "n_estimators": [
+        100,
+        200
+      ],
+      "max_depth": [
+        10,
+        14,
+        18
+      ],
+      "min_samples_leaf": [
+        2,
+        4,
+        8
+      ],
+      "max_features": [
+        0.5,
+        0.75,
+        1.0
+      ]
+    },
+    "lgbm": {
+      "n_estimators": [
+        300,
+        500,
+        800
+      ],
+      "learning_rate": [
+        0.03,
+        0.05,
+        0.08
+      ],
+      "num_leaves": [
+        31,
+        63
+      ],
+      "max_depth": [
+        6,
+        8,
+        10
+      ],
+      "min_child_samples": [
+        50,
+        100,
+        200
+      ],
+      "colsample_bytree": [
+        0.8,
+        1.0
+      ],
+      "reg_lambda": [
+        0.1,
+        1.0
+      ]
+    }
+  },
+  "expanded_search": {
+    "rf": {
+      "n_estimators": [
+        100,
+        200,
+        350
+      ],
+      "max_depth": [
+        10,
+        14,
+        18,
+        24,
+        30
+      ],
+      "min_samples_leaf": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "max_features": [
+        0.35,
+        0.5,
+        0.75,
+        1.0
+      ]
+    },
+    "lgbm": {
+      "n_estimators": [
+        300,
+        500,
+        800,
+        1200
+      ],
+      "learning_rate": [
+        0.02,
+        0.03,
+        0.05,
+        0.08,
+        0.1
+      ],
+      "num_leaves": [
+        31,
+        63,
+        95,
+        127
+      ],
+      "max_depth": [
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "min_child_samples": [
+        25,
+        50,
+        100,
+        200
+      ],
+      "colsample_bytree": [
+        0.65,
+        0.8,
+        1.0
+      ],
+      "reg_lambda": [
+        0.0,
+        0.1,
+        1.0,
+        5.0
+      ]
+    }
+  },
+  "analysis": {
+    "primary_tolerance": 0.02,
+    "sensitivity_tolerances": [
+      0.01,
+      0.02,
+      0.05
+    ],
+    "top_k": [
+      100,
+      500,
+      1000
+    ],
+    "bootstrap_reps": 1000,
+    "bootstrap_seed": 86211,
+    "minimum_topology_groups_for_conditional_interval": 8,
+    "screening_recall_gap_flag": 0.05,
+    "log_uptake_floor": 1e-05
+  },
+  "pairs_C": {
+    "precomb_CO2_16bar": [
+      "geometry_only",
+      "geo_plus_rac"
+    ],
+    "postcomb_CO2_0.015bar": [
+      "geometry_only",
+      "geo_plus_rac"
+    ],
+    "ngp_log_selectivity": [
+      "enriched_interpretable",
+      "geo_plus_rac"
+    ]
+  },
+  "inner_allocation": "longest-first-whole-topology-v1",
+  "study_objective": "pooled-inner-oof-r2-v1",
+  "trial_failure_policy": "block same proposal and require COMPLETE for every frozen trial"
+}

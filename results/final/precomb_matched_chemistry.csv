@@ -1,0 +1,17 @@
+target,model,partition,weighting,delta_r2,delta_recall_at_100
+precomb_CO2_16bar,rf,historical_grouped,structure,0.051884802928779394,0.4375
+precomb_CO2_16bar,rf,historical_grouped,topology,0.1818028580595763,0.4375
+precomb_CO2_16bar,rf,alternative_grouped,structure,0.05299410300760987,0.33166666666666667
+precomb_CO2_16bar,rf,alternative_grouped,topology,0.17771232450290486,0.33166666666666667
+precomb_CO2_16bar,lgbm,historical_grouped,structure,0.08312187748849076,0.51
+precomb_CO2_16bar,lgbm,historical_grouped,topology,0.17254051774810708,0.51
+precomb_CO2_16bar,lgbm,alternative_grouped,structure,0.08578854033372874,0.35
+precomb_CO2_16bar,lgbm,alternative_grouped,topology,0.17348064617698133,0.35
+precomb_H2_24bar,rf,historical_grouped,structure,0.0020456175414304,-0.0050000000000000044
+precomb_H2_24bar,rf,historical_grouped,topology,-0.00027884709654513173,-0.0050000000000000044
+precomb_H2_24bar,rf,alternative_grouped,structure,0.0023479967845910776,0.0050000000000000044
+precomb_H2_24bar,rf,alternative_grouped,topology,-0.00017366181836053762,0.0050000000000000044
+precomb_H2_24bar,lgbm,historical_grouped,structure,0.004253140060817229,0.012500000000000067
+precomb_H2_24bar,lgbm,historical_grouped,topology,0.0004483514136567335,0.012500000000000067
+precomb_H2_24bar,lgbm,alternative_grouped,structure,0.004036743482134342,-0.0033333333333334103
+precomb_H2_24bar,lgbm,alternative_grouped,topology,-0.001648655295082735,-0.0033333333333334103

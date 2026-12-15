@@ -1,0 +1,4 @@
+*.pdf binary
+*.gz binary
+benchmark/** -text
+results/final/** -text

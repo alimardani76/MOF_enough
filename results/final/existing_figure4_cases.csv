@@ -1,0 +1,17 @@
+panel,structure_id,target,partition,fold,family,n_candidates,true_value,prediction,true_rank,predicted_rank,v9_true_rank,v9_predicted_rank
+A,DB7-ddmof_20014,CH4_65bar,historical_grouped,balanced_group_fold_1,geometry_only,53994,47.855772,38.01231144377776,3,50,3,34
+A,DB7-ddmof_20014,CH4_65bar,historical_grouped,balanced_group_fold_1,geo_plus_rac,53994,47.855772,45.250844292019806,3,11,3,9
+A,DB7-ddmof_20014,CH4_65bar,alternative_grouped,alternative_group_fold_5,geometry_only,17609,47.855772,38.30780929845153,21,85,3,34
+A,DB7-ddmof_20014,CH4_65bar,alternative_grouped,alternative_group_fold_5,geo_plus_rac,17609,47.855772,45.30478262971467,21,22,3,9
+B,DB10-dia_sym_4_mc_si__L_5,precomb_CO2_16bar,historical_grouped,balanced_group_fold_2,geometry_only,53994,34.75265,15.749829272978438,3,36932,3,37758
+B,DB10-dia_sym_4_mc_si__L_5,precomb_CO2_16bar,historical_grouped,balanced_group_fold_2,geo_plus_rac,53994,34.75265,36.71444061554917,3,2,3,10
+B,DB10-dia_sym_4_mc_si__L_5,precomb_CO2_16bar,alternative_grouped,alternative_group_fold_5,geometry_only,17609,34.75265,17.377464759542246,91,6453,3,37758
+B,DB10-dia_sym_4_mc_si__L_5,precomb_CO2_16bar,alternative_grouped,alternative_group_fold_5,geo_plus_rac,17609,34.75265,25.780606307891755,91,249,3,10
+C,DB5-hypotheticalMOF_5040363_1_1_1_15_16_5,postcomb_CO2_0.015bar,historical_grouped,balanced_group_fold_3,geometry_only,53994,4.011341,0.5850366709456895,22,1855,22,1606
+C,DB5-hypotheticalMOF_5040363_1_1_1_15_16_5,postcomb_CO2_0.015bar,historical_grouped,balanced_group_fold_3,geo_plus_rac,53994,4.011341,0.9147593426217276,22,865,22,1169
+C,DB5-hypotheticalMOF_5040363_1_1_1_15_16_5,postcomb_CO2_0.015bar,alternative_grouped,alternative_group_fold_5,geometry_only,17609,4.011341,0.8006701369968976,22,489,22,1606
+C,DB5-hypotheticalMOF_5040363_1_1_1_15_16_5,postcomb_CO2_0.015bar,alternative_grouped,alternative_group_fold_5,geo_plus_rac,17609,4.011341,1.0167099106974393,22,634,22,1169
+D,DB12-PAQJUM_freeONLY,postcomb_log_selectivity,historical_grouped,balanced_group_fold_3,geometry_only,53994,3.597588934639418,4.74127432405301,15956,1810,15956,1411
+D,DB12-PAQJUM_freeONLY,postcomb_log_selectivity,historical_grouped,balanced_group_fold_3,geo_plus_rac,53994,3.597588934639418,6.015851579822302,15956,2,15956,1
+D,DB12-PAQJUM_freeONLY,postcomb_log_selectivity,alternative_grouped,alternative_group_fold_5,geometry_only,17609,3.597588934639418,3.9804447336482864,4901,3264,15956,1411
+D,DB12-PAQJUM_freeONLY,postcomb_log_selectivity,alternative_grouped,alternative_group_fold_5,geo_plus_rac,17609,3.597588934639418,4.702707088735997,4901,1106,15956,1

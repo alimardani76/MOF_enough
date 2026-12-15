@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, cite this repository and the ARC-MOF v7 dataset."
+title: "Descriptor Adequacy for Materials Selection in Metal–Organic Framework Adsorption Machine Learning"
+type: software
+authors:
+  - family-names: Alimardani
+    given-names: Hosein
+  - family-names: Abaei
+    given-names: Shayan
+  - family-names: Asgari
+    given-names: Mehrdad
+repository-code: "https://github.com/alimardani76/MOF_enough"
+license: MIT

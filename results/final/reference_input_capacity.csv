@@ -1,0 +1,6 @@
+target,high,low,rows,maximum_absolute_difference_mmol_g
+postcomb_working_capacity,postcomb_CO2_0.15bar,postcomb_CO2_0.015bar,255939,8.881784197001252e-16
+precomb_working_capacity,precomb_CO2_16bar,precomb_CO2_0.4bar,255939,7.105427357601002e-15
+ngp_working_capacity,ngp_CO2_1.0bar,ngp_CO2_0.1bar,255939,1.7763568394002505e-15
+landfill_working_capacity,landfill_CO2_3.2bar,landfill_CO2_0.26bar,255939,3.552713678800501e-15
+methane_storage_working_capacity,CH4_65bar,CH4_5.8bar,255939,7.105427357601002e-15

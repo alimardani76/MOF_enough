@@ -1,0 +1,8 @@
+﻿target,comparator,reference,scope,historical_basis,two_family_limit
+CH4_65bar,geometry_only,geo_plus_rac,B,"High-pressure geometry baseline vs chemistry-enriched family. Saved mean grouped R2 across models 0.930 vs 0.964.","The near-performing enriched-interpretable family is assessed in A only."
+precomb_CO2_16bar,geometry_only,geo_plus_rac,B and C,"Direct Table 1 and S9 dispute. Saved Recall@100 about 0.03 vs 0.52.","Other operational alternatives remain in A."
+postcomb_CO2_0.015bar,geometry_only,geo_plus_rac,B and C,"Original geometry recommendation vs chemistry contribution for dilute CO2.","C keeps this pair only."
+postcomb_CO2_0.015bar,geometry_plus_topology,geo_plus_rac,B only,"Historical Layer A group-level topology challenger. B fits all three families and compares each matched pair.","C does not test the tuning-seed or search-space sensitivity of this added family."
+postcomb_working_capacity,geometry_plus_topology,geo_plus_rac,B,"Strong historical simpler challenger versus the selected Geo+RAC family.","A also assesses the geometry-only baseline."
+ngp_log_selectivity,enriched_interpretable,geo_plus_rac,B and C,"Layer C selected Geo+RAC with enriched-interpretable as a strong simpler comparator.","Geometry-only remains in A."
+landfill_log_selectivity,enriched_interpretable,geo_plus_rac,B,"Layer C selected Geo+RAC with enriched-interpretable as a strong simpler comparator.","Geometry-only remains in A."

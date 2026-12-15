@@ -1,0 +1,13 @@
+outer,fold,train,validation,validation_groups
+balanced_group_fold_0,0,107988,53994,152
+balanced_group_fold_0,1,107988,53994,151
+balanced_group_fold_0,2,107988,53994,149
+balanced_group_fold_1,0,147951,53994,152
+balanced_group_fold_1,1,147951,53994,149
+balanced_group_fold_1,2,107988,93957,1
+balanced_group_fold_2,0,147951,53994,149
+balanced_group_fold_2,1,147951,53994,151
+balanced_group_fold_2,2,107988,93957,1
+balanced_group_fold_3,0,147951,53994,152
+balanced_group_fold_3,1,147951,53994,151
+balanced_group_fold_3,2,107988,93957,1

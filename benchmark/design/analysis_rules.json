@@ -1,0 +1,17 @@
+﻿{
+  "primary_recommendation_partition": ["historical_grouped", "alternative_grouped"],
+  "operational_order": ["geometry_only", "enriched_interpretable", "geometry_plus_topology", "rac_only", "geo_plus_rac"],
+  "eligibility_excluded": ["topology_only"],
+  "recommendation_rule": "For each model and weighting and both OOD partitions require the point loss and upper 95% paired conditional cluster bound against every eligible family to be within tolerance. The smallest eligible family wins. A missing interval or no common eligible family is inconclusive.",
+  "screening_rule": "Report fold-local empirical Recall@100, @500 and @1000. Require consistent tied for best status across both OOD partitions and all shortlist sizes and nonlinear models to name a screening leader. Flag regression-recommended families with an empirical deficit greater than 0.05. These are comparative results and absolute recall remains visible.",
+  "tie_break": "Descending prediction or true value then ascending structure ID",
+  "topology_weights": "Each structure gets weight 1 / count of its topology within the evaluation population",
+  "bootstrap_scope": "Percentile 95% paired topology-cluster bootstrap conditional on the fitted predictions and partition. Retain the same bootstrap draws across descriptors. Screening intervals condition additionally on the realized shortlist and true top-K membership within each fold. Never infer across-partition or retraining uncertainty from these intervals.",
+  "working_capacity_components": {
+    "postcomb_working_capacity": ["postcomb_CO2_0.15bar", "postcomb_CO2_0.015bar"],
+    "precomb_working_capacity": ["precomb_CO2_16bar", "precomb_CO2_0.4bar"],
+    "ngp_working_capacity": ["ngp_CO2_1.0bar", "ngp_CO2_0.1bar"],
+    "landfill_working_capacity": ["landfill_CO2_3.2bar", "landfill_CO2_0.26bar"],
+    "methane_storage_working_capacity": ["CH4_65bar", "CH4_5.8bar"]
+  }
+}

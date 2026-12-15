@@ -1,0 +1,17 @@
+{
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "daal": "2026.1.0",
+    "lightgbm": "4.6.0",
+    "numpy": "1.26.4",
+    "optuna": "4.5.0",
+    "pandas": "2.3.2",
+    "psutil": "7.0.0",
+    "pyarrow": "21.0.0",
+    "scikit-learn": "1.9.0",
+    "scikit-learn-intelex": "2026.1.0",
+    "scipy": "1.17.1",
+    "sqlalchemy": "2.0.43",
+    "threadpoolctl": "3.6.0"
+  }
+}

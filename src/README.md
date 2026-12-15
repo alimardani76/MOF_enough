@@ -1,7 +1,7 @@
-# Source Code
+# Scientific source
 
-- `step1_prepare_dataset/` — ARC-MOF merge and strict cohort construction.
-- `step2_train_models/` — model training and prediction generation.
-- `step3A_descriptor_analysis/` — topology-transfer gap, descriptor atlas, descriptor-gain map, recommendation table.
-- `step3B_target_screening_analysis/` — direct/post-hoc selectivity, working-capacity audit, top-K diagnostics.
-- `figure_generation/` — final figure generation scripts.
+- [step1_prepare_dataset](step1_prepare_dataset/) prepares the common cohort and descriptors.
+- [publication](publication/) reproduces the manuscript's numerical plots, verifies the descriptor decisions, and includes the analytical exporter for archived prediction-level results.
+- [benchmark/src](../benchmark/src/) contains the executed fitting, tuning and analysis implementation.
+
+See the [repository instructions](../README.md#published-analysis-reproduction) for the analysis-only workflow.
